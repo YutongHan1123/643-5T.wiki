@@ -45,3 +45,4 @@ I summarized the most important characteristics from my interviewers, which form
 
 ### WEEK 6
 
+![mapping](https://github.com/YutongHan1123/643-5T/blob/master/1621273140.jpg)
