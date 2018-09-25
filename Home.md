@@ -38,6 +38,7 @@ I summarized the most important characteristics from my interviewers, which form
 
 ### WEEK 5
 
+![Tom](https://github.com/YutongHan1123/643-5T/blob/master/1191059215.jpg)
 ![Mary](https://github.com/YutongHan1123/643-5T/blob/master/932801591.jpg)
 
 
