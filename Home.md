@@ -14,5 +14,5 @@ I have gone through several websites like [中国知网](http://www.cnki.net/), 
 2. Internet Addiction Tese (Young, 1997)
 3. 
 The first one and second one are pretty older and authoritative in this field. The third one is recently developed and pointed to Facebook. After discussion, we believe the second one, which is original and worldwide is the most suitable for us to select people who have Social Media Addiction. Because we could test people from different countries due to the authoritative translation of IAT.
-
+![IAT Questionaire](https://github.com/YutongHan1123/643-5T/blob/master/IAT%20Questionire.png)
  
