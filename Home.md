@@ -11,8 +11,8 @@ I spent a lot of time on reading several chapters of textbook. Some sentences fr
 After discussion, our team name is called as the Social Alliance Team, sounds easy to remember, right? :)
 I have gone through several websites like [中国知网](http://www.cnki.net/), [万方数据库](http://www.wanfangdata.com.cn/index.html), [百度学术](https://xueshu.baidu.com/) to be well informed about SMF and SMA. After reading 31 articles, I found there's several scales for us to use:
 1. Generalized Pathological Internet Use Scale (Caplan, 2001)
-2. Internet Addiction Tese (Young, 1997)
-3. 
+2. Internet Addiction Test (Young, 1997)
+3. Facebook Addiction Scale (Cecilie, 2012)
 The first one and second one are pretty older and authoritative in this field. The third one is recently developed and pointed to Facebook. After discussion, we believe the second one, which is original and worldwide is the most suitable for us to select people who have Social Media Addiction. Because we could test people from different countries due to the authoritative translation of IAT.
 ![IAT Questionaire](https://github.com/YutongHan1123/643-5T/blob/master/IAT%20Questionire.png)
 
@@ -27,7 +27,8 @@ Questions everyone must ask:
 6. Which web communities do you prefer? What characteristics do you prefer?
 
 In addition, I also ask other questions from my own curiosity:
-
+1. Did you ever make a net friend? If yes, did you ever want to meet him/her in the real life?
+2.  
 And I did find something interesting. The game addicts prefer to  
 I summarized the most important characteristics from my interviewers, which forms Jerry.
 ![Jerry](https://github.com/YutongHan1123/643-5T/blob/master/618248928.jpg)
