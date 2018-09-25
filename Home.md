@@ -4,5 +4,15 @@ It's the very first class that I listened to and communicated with professor and
 ![First Week Photo](https://github.com/YutongHan1123/643-5T/blob/master/First%20class%20Brainstorm.png)
 
 ### WEEK 2
-I spent a lot of time on reading several chapters of textbook. Some sentences from that is hard to fully understand and master. I think that's mainly because the author is an American. Cairo's books like the Functional Art is more easy for me to read because of less complex grammar and jokes. But the book indeed brings some basic principles and concepts concerning UX Design. In class, 
-![](https://github.com/YutongHan1123/643-5T/blob/master/1973726939.jpg)
+I spent a lot of time on reading several chapters of textbook. Some sentences from that is hard to fully understand and master. I think that's mainly because the author is an American. Cairo's books like the Functional Art is more easy for me to read because of less complex grammar and jokes. But the book indeed brings some basic principles and concepts concerning UX Design. In class, we did concept mapping and clustering to create and group different communities. Then, Jinqi, Yuan, Hal and I were interested on mental health at the same time, so that we became a group to deal with our project about mental health. To be more specific, we decided to focus on Social Media Fatigue and Social Media Addiction. We wrote down several features and characteristics. After discussion, we thought that's better for us to read some articles, researches about SMF and SMA. 
+![Features and Characteristics](https://github.com/YutongHan1123/643-5T/blob/master/1973726939.jpg)
+
+### week 3
+After discussion, our team name is called as the Social Alliance Team, sounds easy to remember, right? :)
+I have gone through several websites like [中国知网](http://www.cnki.net/), [万方数据库](http://www.wanfangdata.com.cn/index.html), [百度学术](https://xueshu.baidu.com/) to be well informed about SMF and SMA. After reading 31 articles, I found there's several scales for us to use:
+1. Generalized Pathological Internet Use Scale
+2. Internet Addiction Tese (Young, 1997)
+3. 
+The first one and second one are pretty older and authoritative in this field. The third one is recently developed and pointed to Facebook. After discussion, we believe the second one, which is original and worldwide is the most suitable for us to select people who have Social Media Addiction. Because we could test people from different countries due to the authoritative translation of IAT.
+
+ 
