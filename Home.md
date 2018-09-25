@@ -31,7 +31,7 @@ In addition, I also ask other questions from my own curiosity:
 And I did find something interesting. The game addicts prefer to  
 I summarized the most important characteristics from my interviewers, which forms Jerry.
 ![Jerry](https://github.com/YutongHan1123/643-5T/blob/master/618248928.jpg)
-
+![https://github.com/YutongHan1123/643-5T/blob/master/1036901663.jpg](Jerry)
 
 
 
