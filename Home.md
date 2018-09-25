@@ -28,5 +28,10 @@ Questions everyone must ask:
 
 In addition, I also ask other questions from my own curiosity:
 
+And I did find something interesting. The game addicts prefer to  
+I summarized the most important characteristics from my interviewers, which forms Jerry.
+
+
 
 ### WEEK 5
+
