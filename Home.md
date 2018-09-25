@@ -37,3 +37,7 @@ I summarized the most important characteristics from my interviewers, which form
 
 ### WEEK 5
 
+
+
+### WEEK 6
+
