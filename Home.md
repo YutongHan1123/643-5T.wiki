@@ -55,9 +55,12 @@ Our product uses the reward of discount movie tickets to get people out of the d
 The main persona we based our idea off of was Mary. She is obsessed with various types of movies and TV programs. Her favorites are Big Brother-type reality shows and Marvel superhero movies.
 Mary has to watch everything as it comes out. She feels that real life is boring, and she gets more emotionally attached to fictional characters than real people.
 Except the work we did together. I drew the storyboard by APP-SKETCH on iPad. It's very easy to use.
-
-
-
-
+![](https://github.com/YutongHan1123/643-5T/blob/master/1.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/2.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/3.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/4.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/5.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/6.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/7.jpg)
 ### WEEK 6
 
