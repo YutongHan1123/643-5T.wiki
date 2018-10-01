@@ -49,6 +49,8 @@ The main goals for this project are to:
 1. Encourage real-life social interaction
 2. Facilitate repeat visits
 3. Give a tangible reward to players to get them in the door
+
+
 **Description of design solution**
 Our product uses the reward of discount movie tickets to get people out of the door and into theaters. Users are forced to play a social icebreaker game to get to know their fellow movie lovers before they get the discount. Over time, they will learn more and more about these people and become friends.
 **Summarize modeling phase (personas)**
