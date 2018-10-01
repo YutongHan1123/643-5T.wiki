@@ -10,9 +10,13 @@ I spent a lot of time on reading several chapters of textbook. Some sentences fr
 ### WEEK 3
 After discussion, our team name is called as the Social Alliance Team, sounds easy to remember, right? :)
 I have gone through several websites like [中国知网](http://www.cnki.net/), [万方数据库](http://www.wanfangdata.com.cn/index.html), [百度学术](https://xueshu.baidu.com/) to be well informed about SMF and SMA. After reading 31 articles, I found there's several scales for us to use:
+
+
 1. Generalized Pathological Internet Use Scale (Caplan, 2001)
 2. Internet Addiction Test (Young, 1997)
 3. Facebook Addiction Scale (Cecilie, 2012)
+
+
 The first one and second one are pretty older and authoritative in this field. The third one is recently developed and pointed to Facebook. After discussion, we believe the second one, which is original and worldwide is the most suitable for us to select people who have Social Media Addiction. Because we could test people from different countries due to the authoritative translation of IAT.
 ![IAT Questionaire](https://github.com/YutongHan1123/643-5T/blob/master/IAT%20Questionire.png)
 
@@ -41,8 +45,12 @@ I summarized the most important characteristics from my interviewers, which form
 
 ### WEEK 5
 This week we discussed and dealt with the user flow and prototype. In the beginning, I wanted to make super cool and fantastic prototype, ignoring the suggestion of little to no styling/color/typography. My teammates dissuaded me from doing that. And they did the right thing. We don't have enough time to fix it perfectly. After shortly discussion, we defined four important key elements.
+
+
 **Purpose**
 Many fans of movies only socialize in online communities, as they have trouble making friends face to face if they do not share the same interests. Our purpose is to encourage these people to leave the house and socialize with people who are fans of the same movies as them.
+
+
 **Final project objective**
 or movie lovers who have some trouble making friends in real life, Movie Club will encourage them to meet up and play a game for discount movie tickets. Different from Movie Pass, Movie Club helps facilitate social interactions, helping users make friends.
 The main goals for this project are to:
@@ -53,9 +61,13 @@ The main goals for this project are to:
 
 **Description of design solution**
 Our product uses the reward of discount movie tickets to get people out of the door and into theaters. Users are forced to play a social icebreaker game to get to know their fellow movie lovers before they get the discount. Over time, they will learn more and more about these people and become friends.
+
+
 **Summarize modeling phase (personas)**
 The main persona we based our idea off of was Mary. She is obsessed with various types of movies and TV programs. Her favorites are Big Brother-type reality shows and Marvel superhero movies.
 Mary has to watch everything as it comes out. She feels that real life is boring, and she gets more emotionally attached to fictional characters than real people.
+
+
 Except the work we did together. I drew the storyboard by APP-SKETCH on iPad. It's very easy to use.
 ![](https://github.com/YutongHan1123/643-5T/blob/master/1.jpg)
 ![](https://github.com/YutongHan1123/643-5T/blob/master/2.jpg)
