@@ -89,6 +89,7 @@ After deep communication in class, we received a sea of valid suggestion from cl
 In this case, we asked potential audiences for the their preference while using this app to improve comfort and reduce creepiness. For instance, what kind of people they think is creepy? Do they feel comfortable or uncomfortable during games? What kind of game do they want to play with?
 
 [User Test](https://github.com/YutongHan1123/643-5T/blob/master/User%20Testing.mp4)
+
 After that, we did user test. To our surprise, unlike our original imagination, our user wasn’t concerned with the “creep” factor! Discounted ticket is undoubtedly the most attractive factor that movie lovers care about. According to feedback, we updated our prototyping as follow:
 1. Add "Search By..."
 ![Search By](https://github.com/YutongHan1123/643-5T/blob/master/Search%20By.png)
