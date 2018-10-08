@@ -48,10 +48,12 @@ This week we discussed and dealt with the user flow and prototype. In the beginn
 
 
 **Purpose**
+
 Many fans of movies only socialize in online communities, as they have trouble making friends face to face if they do not share the same interests. Our purpose is to encourage these people to leave the house and socialize with people who are fans of the same movies as them.
 
 
 **Final project objective**
+
 or movie lovers who have some trouble making friends in real life, Movie Club will encourage them to meet up and play a game for discount movie tickets. Different from Movie Pass, Movie Club helps facilitate social interactions, helping users make friends.
 The main goals for this project are to:
 1. Encourage real-life social interaction
@@ -60,10 +62,12 @@ The main goals for this project are to:
 
 
 **Description of design solution**
+
 Our product uses the reward of discount movie tickets to get people out of the door and into theaters. Users are forced to play a social icebreaker game to get to know their fellow movie lovers before they get the discount. Over time, they will learn more and more about these people and become friends.
 
 
 **Summarize modeling phase (personas)**
+
 The main persona we based our idea off of was Mary. She is obsessed with various types of movies and TV programs. Her favorites are Big Brother-type reality shows and Marvel superhero movies.
 Mary has to watch everything as it comes out. She feels that real life is boring, and she gets more emotionally attached to fictional characters than real people.
 
