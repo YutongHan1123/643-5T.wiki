@@ -34,6 +34,7 @@ In addition, I also ask other questions from my own curiosity:
 1. Did you ever make a net friend? If yes, did you ever want to meet him/her in the real life?
 2. Are you used to staying up late, perhaps surfing the Internet?
 3. Do you often feel lonely without web?
+
 And I did find something interesting. One game addict prefers to play games with real friends in life instead of making web friends. They told me it's hard to believe strangers in the web. But if there's a safety an d interesting web community existing, they want to chat with strangers who can connect with them. Other one has meet web friends who play the game War3 with him in the real world. And in fact, it's a fantastic experience for them to have dinner together and communicate with each other. 3 addicts told me they prefer to make web friends through music community.
 I summarized the most important characteristics from my interviewers, which forms Jerry.
 ![Jerry](https://github.com/YutongHan1123/643-5T/blob/master/618248928.jpg)
