@@ -77,4 +77,16 @@ Except the work we did together. I drew the storyboard by APP-SKETCH on iPad. It
 ![](https://github.com/YutongHan1123/643-5T/blob/master/6.jpg)
 ![](https://github.com/YutongHan1123/643-5T/blob/master/7.jpg)
 ### WEEK 6
+After deep communication in class, we received a sea of valid suggestion from classmates and professors. There are several points we recorded:
+1. Searching by ….Friends & New Movies/ Search bar on first screen / Feature to invite people;
+2. Creating an independent section for users of Movie Club; (Good Seats!)
+3. If there are many users participating in the game, or there are many games processing at the same time. Theaters can provide specific areas for them. 
+4. Playing at the seats before movie start.
+5. Playing using the screen.
+6. refund of other movie
+7. Profile for the trivia
 
+In this case, we asked potential audiences for the their preference while using this app to improve comfort and reduce creepiness. For instance, what kind of people they think is creepy? Do they feel comfortable or uncomfortable during games? What kind of game do they want to play with?
+
+After that, we did user test and 
+[User Test](https://github.com/YutongHan1123/643-5T/blob/master/User%20Testing.mp4)
