@@ -47,9 +47,11 @@ I summarized the most important characteristics from my interviewers, which form
 This week we discussed and dealt with the user flow and prototype. In the beginning, I wanted to make super cool and fantastic prototype, ignoring the suggestion of little to no styling/color/typography. My teammates dissuaded me from doing that. And they did the right thing. We don't have enough time to fix it perfectly. After shortly discussion, we defined four important key elements.
 
 
+
 **Purpose**
 
 Many fans of movies only socialize in online communities, as they have trouble making friends face to face if they do not share the same interests. Our purpose is to encourage these people to leave the house and socialize with people who are fans of the same movies as them.
+
 
 
 **Final project objective**
@@ -61,9 +63,11 @@ The main goals for this project are to:
 3. Give a tangible reward to players to get them in the door
 
 
+
 **Description of design solution**
 
 Our product uses the reward of discount movie tickets to get people out of the door and into theaters. Users are forced to play a social icebreaker game to get to know their fellow movie lovers before they get the discount. Over time, they will learn more and more about these people and become friends.
+
 
 
 **Summarize modeling phase (personas)**
