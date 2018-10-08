@@ -91,8 +91,8 @@ In this case, we asked potential audiences for the their preference while using 
 [User Test](https://github.com/YutongHan1123/643-5T/blob/master/User%20Testing.mp4)
 After that, we did user test. To our surprise, unlike our original imagination, our user wasn’t concerned with the “creep” factor! Discounted ticket is undoubtedly the most attractive factor that movie lovers care about. According to feedback, we updated our prototyping as follow:
 1. Add "Search By..."
-
-2. Add the feature of "Inviting Friends"
+![Search By](https://github.com/YutongHan1123/643-5T/blob/master/Search%20By.png)
+2. Add the feature of "Invite Friends"
 ![Invite Friends](https://github.com/YutongHan1123/643-5T/blob/master/Invite%20Friends.png)
-3. Replace grading people by star by "Adding Friends"
+3. Replace grading people by star by "Add Friends"
 ![Add Friends](https://github.com/YutongHan1123/643-5T/blob/master/Add%20Friends.png)
