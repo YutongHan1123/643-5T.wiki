@@ -93,6 +93,6 @@ After that, we did user test. To our surprise, unlike our original imagination, 
 1. Add "Search By..."
 
 2. Add the feature of "Inviting Friends"
-
+![Invite Friends](https://github.com/YutongHan1123/643-5T/blob/master/Invite%20Friends.png)
 3. Replace grading people by star by "Adding Friends"
 ![Add Friends](https://github.com/YutongHan1123/643-5T/blob/master/Add%20Friends.png)
