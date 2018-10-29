@@ -20,12 +20,12 @@ Because a myriad of people use Didi Chuxing, which provided nearly 7.43 billion 
 
 
 We summarized our findings from the interviews during discussion, brainstorming which route our project to go forward as following:
-1. Redesign existing IACP infographic about gender bias in a way that is easier to read and visually appealing. Size it to mobile phone screens.
-2. Create new infographic about data collected via COURAGE surveys. Currently, surveys have been conducted with the community and advocates. In the future, there may be surveys with police officers.
+### 1. Redesign existing IACP infographic about gender bias in a way that is easier to read and visually appealing. Size it to mobile phone screens.
+### 2. Create new infographic about data collected via COURAGE surveys. Currently, surveys have been conducted with the community and advocates. In the future, there may be surveys with police officers.
   * _Use the infographic data to create a social media campaign that will inform the public and begin a conversation about domestic violence and sexual assault_
 
 
-3. Create a two way app or website. It will include a platform for callers and a platform for police officers.
+### 3. Create a two way app or website. It will include a platform for callers and a platform for police officers.
   * _Users will have access to information that tells them what to do in a situation_
   * _Be able to contact the officers in a discrete way or a different contact if they are not ready to speak with police_
   * _Officers will have access to resources and interactive checklists for different situations_
@@ -33,5 +33,5 @@ We summarized our findings from the interviews during discussion, brainstorming 
   * _App or website will be discrete so if anyone else looks at it they will be misled on what it is used for (weather, recipes, etc)_
 
 
-4. Incorporate VR training for police officers
-5. Education in schools
+### 4. Incorporate VR training for police officers
+### 5. Education in schools
