@@ -26,6 +26,8 @@ We summarized our findings from the interviews during discussion, brainstorming 
 
 
   _Use the infographic data to create a social media campaign that will inform the public and begin a conversation about domestic violence and sexual assault_
+
+
 3. Create a two way app or website. It will include a platform for callers and a platform for police officers.
 
 
@@ -34,5 +36,7 @@ We summarized our findings from the interviews during discussion, brainstorming 
   _Officers will have access to resources and interactive checklists for different situations_
   _Can be used to collect data on police usage and actions taken_
   _App  or website will be discrete so if anyone else looks at it they will be misled on what it is used for (weather, recipes, etc)_
+
+
 4. Incorporate VR training for police officers
 5. Education in schools
