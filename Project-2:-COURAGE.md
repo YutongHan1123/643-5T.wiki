@@ -9,14 +9,13 @@ In the beginning, I was a little confused about the topic. Since the movie "Home
 5. Underserved populations
 More specifically, our team is focusing on DV/SA in domestic terms. We read all the articles sent by Lien and did some researches ourselves. During discussion, we viewed existing work and products to inspire our imagination and recorrect our wrong ideas. In fact, I found an app has similar functions:
 ### PPsafety App--a personal defense APP
-In fact, many girls use this app in China, due to a startling news--a Didi Chuxing, similar to Uber, driver killed his passenger, who is an airline stewardess on May 5. 
-[Didi Chuxing](http://www.chinadaily.com.cn/a/201805/14/WS5af8dc89a3103f6866ee8161.html)
-Because a myriad of people use Didi Chuxing, which provided nearly 7.43 billion OpenDrive mobile drivesharing service in 2017 in China, every young ladies got into a panic. And PPsafety did give us a little protection, resulting from functions like:
+In fact, many girls use this app in China, due to a startling news--a [Didi Chuxing](http://www.chinadaily.com.cn/a/201805/14/WS5af8dc89a3103f6866ee8161.html), similar to Uber, driver killed his passenger, who is an airline stewardess on May 5. 
+Because a myriad of people use Didi Chuxing, which provided nearly 7.43 billion OpenDrive mobile drivesharing service in 2017 in China, every young ladies got into a panic. And [PPsafety](https://play.google.com/store/apps/details?id=com.zhongan.papa&hl=en_US) did give us a little protection, resulting from functions like:
 1. add family, boyfriend or best friends to be emergency. When you ask for help for self protection, they will receive the message of alarm at the first time 
 2. preset a duration and PPsafety will track the location through GPS. After the end of the pre-setting time if you don’t end the program, PPsafety will automatically send a SMS to emergency contacts
 3. In case of emergency, PPsafety will automatically activate the recording function of the phone. It records the sounds and provides an evidence for the police if there is something unexpected.
 4. If you can't speak in an emergency situation, PPsafety will send messages to emergency contacts with on click.
-[PPsafety](https://play.google.com/store/apps/details?id=com.zhongan.papa&hl=en_US)
+
 
 
 
