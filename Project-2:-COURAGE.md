@@ -34,3 +34,5 @@ We summarized our findings from the interviews during discussion, brainstorming 
 
 ### 4. Incorporate VR training for police officers
 ### 5. Education in schools
+
+# WEEK 2 Stakeholder Mapping and Personas
