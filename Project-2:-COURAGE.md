@@ -1,0 +1,31 @@
+# WEEK 1 Interview and Search
+
+For this project, we are working with the COURAGE, which works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders. 
+In the beginning, I was a little confused about the topic. Since the movie "Home Truth", which is a story of a woman whose daughters were murdered by their father with the ignorance of police, even she called them for help several times, and core content are tightly around domestic violence and sexual assault, I thought our target audiences should be victims and abusers from DV/SA. However, I figured out that the COURAGE aims to improve access to safety and justice for all survivors after first interview with Rosie Hidalgo and second speaking with Caitlyn and Simone, with a particular focus on: 
+1. Women of color
+2. Immigrant women
+3. Disabled women
+4. LGBTQI individuals
+5. Underserved populations
+More specifically, our team is focusing on DV/SA in domestic terms. We read all the articles sent by Lien and did some researches ourselves. During discussion, we viewed existing work and products to inspire our imagination and recorrect our wrong ideas. In fact, I found an app has similar functions:
+### PPsafety App--a personal defense APP
+In fact, many girls use this app in China, due to a startling news--a Didi Chuxing, similar to Uber, driver killed his passenger, who is an airline stewardess on May 5. 
+[Didi Chuxing](http://www.chinadaily.com.cn/a/201805/14/WS5af8dc89a3103f6866ee8161.html)
+Because a myriad of people use Didi Chuxing, which provided nearly 7.43 billion OpenDrive mobile drivesharing service in 2017 in China, every young ladies got into a panic. And PPsafety did give us a little protection, resulting from functions like:
+1. add family, boyfriend or best friends to be emergency. When you ask for help for self protection, they will receive the message of alarm at the first time 
+2. preset a duration and PPsafety will track the location through GPS. After the end of the pre-setting time if you don’t end the program, PPsafety will automatically send a SMS to emergency contacts
+3. In case of emergency, PPsafety will automatically activate the recording function of the phone. It records the sounds and provides an evidence for the police if there is something unexpected.
+4. If you can't speak in an emergency situation, PPsafety will send messages to emergency contacts with on click.
+[PPsafety](https://play.google.com/store/apps/details?id=com.zhongan.papa&hl=en_US)
+We summarized our findings from the interviews during discussion, brainstorming which route our project to go forward as following:
+1. Redesign existing IACP infographic about gender bias in a way that is easier to read and visually appealing. Size it to mobile phone screens.
+2. Create new infographic about data collected via COURAGE surveys. Currently, surveys have been conducted with the community and advocates. In the future, there may be surveys with police officers.
+  _Use the infographic data to create a social media campaign that will inform the public and begin a conversation about domestic violence and sexual assault_
+3. Create a two way app or website. It will include a platform for callers and a platform for police officers.
+  _Users will have access to information that tells them what to do in a situation_
+  _Be able to contact the officers in a discrete way or a different contact if they are not ready to speak with police_
+  _Officers will have access to resources and interactive checklists for different situations_
+  _Can be used to collect data on police usage and actions taken_
+  _App  or website will be discrete so if anyone else looks at it they will be misled on what it is used for (weather, recipes, etc)_
+4. Incorporate VR training for police officers
+5. Education in schools
