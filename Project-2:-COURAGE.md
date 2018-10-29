@@ -17,6 +17,9 @@ Because a myriad of people use Didi Chuxing, which provided nearly 7.43 billion 
 3. In case of emergency, PPsafety will automatically activate the recording function of the phone. It records the sounds and provides an evidence for the police if there is something unexpected.
 4. If you can't speak in an emergency situation, PPsafety will send messages to emergency contacts with on click.
 [PPsafety](https://play.google.com/store/apps/details?id=com.zhongan.papa&hl=en_US)
+
+
+
 We summarized our findings from the interviews during discussion, brainstorming which route our project to go forward as following:
 1. Redesign existing IACP infographic about gender bias in a way that is easier to read and visually appealing. Size it to mobile phone screens.
 2. Create new infographic about data collected via COURAGE surveys. Currently, surveys have been conducted with the community and advocates. In the future, there may be surveys with police officers.
