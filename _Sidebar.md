@@ -1,1 +1,1 @@
-# what's sidebar
+Click to see my journal
