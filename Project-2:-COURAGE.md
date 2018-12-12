@@ -55,23 +55,18 @@ Our next step is to create prototypes.
 
 Scenario #1: Victim
 In this scenario, the victim is using Themis to compile evidence (audio, photo, video, text and so forth) and look through informational resources. If the victim wants to, they have to option to submit then abuser’s name to a matching system to see if this person has been reported before. The victim has the option to submit information to law enforcement so that a case is opened. The victim would get a notification that the information they submitted has been received.
-
-
-
- 
-
- 
+![](https://github.com/YutongHan1123/643-5T/blob/master/victim.jpg)
+https://github.com/YutongHan1123/643-5T/blob/master/victim%20flow.jpg 
 
 Scenario #2: Law Enforcement
 In this scenario, the officer receives a notification for a new case via Themis and can review the information before speaking in person with the victim. The officer checks off that he has received the information once he reviews it. After meeting with the victim, the officer fills out the checklist containing details about the situation through Themis (which can be reviewed on a computer, as well) and data is sent to a database.
-
-
- 
-
- 
+![](https://github.com/YutongHan1123/643-5T/blob/master/officer.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/officer%20flow.jpg)
 
 Scenario #3: Advocate
 In this scenario, the advocate receives a notification of a new case and can review the case details. The advocate communicates with the victim about the situation and later receives a checklist of the victim’s needs, such as help buying food or finding a job. The advocate uses Themis to communicate with other advocacy groups to find resources for the victim. The advocate communicates back with the victim and refers them to the best place for help.
+![](https://github.com/YutongHan1123/643-5T/blob/master/advocate.jpg)
+![](https://github.com/YutongHan1123/643-5T/blob/master/advocate%20flow.jpg)
 
 # WEEK4 Final Concept: Themis
 
@@ -107,6 +102,7 @@ Many of our competitors offer ways to compile evidence or to have emergency cont
 
 ## Stakeholders
 Key Stakeholders: law enforcement, policy makers, advocacy leaders, community
+![](https://github.com/YutongHan1123/643-5T/blob/master/stakeholder.png)
 
 
 ## User Interviews and Observations
