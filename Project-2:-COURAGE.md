@@ -48,18 +48,17 @@ We worked on design thinking with the another team and law students. In this cas
 ![Insight statement](https://github.com/YutongHan1123/643-5T/blob/master/interectionlity.jpeg)
 ![Persona](https://github.com/YutongHan1123/643-5T/blob/master/persona.jpeg)  
 
-Now that we had an idea of where we wanted our product to go, we created scenarios and user flows. This helped us see how our product would actually be used and map out the user’s journey.
+# WEEK3 Scenarios & User Flows
+We shared our ideas of where we wanted our product to go, we created scenarios and user flows together. During the discussion, I drew the sketches of scenarios, while Jinqi and Juniette finished user flows by LUMA storyboard and concept poster. This helped us see how our product would actually be used and map out the user’s journey.
 
-Our next step will be to create prototypes.
+Our next step is to create prototypes.
 
  
 
 Scenario #1: Victim
-In this scenario, the victim is using Themis to compile evidence (audio, photo, video, text) and look through informational resources. If the victim wants to, they have to option to submit then abuser’s name to a matching system to see if this person has been reported before. The victim has the option to submit information to law enforcement so that a case is opened. The victim would get a notification that the information they submitted has been received.
+In this scenario, the victim is using Themis to compile evidence (audio, photo, video, text and so forth) and look through informational resources. If the victim wants to, they have to option to submit then abuser’s name to a matching system to see if this person has been reported before. The victim has the option to submit information to law enforcement so that a case is opened. The victim would get a notification that the information they submitted has been received.
 
-Design Document_ Domestic 1.jpg
 
-f1.jpg
 
  
 
@@ -68,9 +67,6 @@ f1.jpg
 Scenario #2: Law Enforcement
 In this scenario, the officer receives a notification for a new case via Themis and can review the information before speaking in person with the victim. The officer checks off that he has received the information once he reviews it. After meeting with the victim, the officer fills out the checklist containing details about the situation through Themis (which can be reviewed on a computer, as well) and data is sent to a database.
 
-Design Document_ Domestic 2.jpg
-
-f2.jpg
 
  
 
