@@ -103,7 +103,7 @@ This week we met several times for presentation. We're little afraid of lousy pe
 ## User Flow
 ![u f](https://github.com/YutongHan1123/643-5T/blob/master/user%20flow.png)
 ## Prototype
-![](https://github.com/YutongHan1123/643-5T/blob/master/movieclub-userflow.mp4)
+[prototype video](https://github.com/YutongHan1123/643-5T/blob/master/movieclub-userflow.mp4)
 
 
 ## First Presentation
