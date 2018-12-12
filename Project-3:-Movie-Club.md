@@ -19,8 +19,27 @@ We could conclude that the Chinese are a big fan of movies. However, the situati
 > * The number of subscriptions to online video services around the world grew to 446.8 million in 2017 – a 33 percent increase compared to 2016.
 > * Online video content viewing in the United States continued to increase in 2017, reaching 167.5 billion views and transactions – a 41 percent jump compared to 2016.
 > * Americans now spend 49 percent of their media time on a digital platform.
+We were little confused because people seem like care about the price of tickets and movie is just a little part of their life. But our target audience is a movie fan. So data is not the whole story. All in all, we wanted to gain more suggestion from Lien to avoid getting lost in data. In this case, we made an appointment with Lien and continued to do searches for the project.
 # WEEK2 Interview and Search
+We did gain a lot from meeting with Lien. She told us we could try other roads, not just focus on movie fans, or we can still concentrate on movie fans, but why? Why do we want to care about movie fans? Think about the beginning, we want to help people who are internet addicts to build a real relationship with other people. We thought we need interview to get close to people who are a real movie fan. Data is not enough. Besides, Lien also asked us a great question: what's the difference between our app with IMDB, Rotten Tomatoes? I vaguely feel the difference. But we need to do more research.
+## Interview
+We did some researches to see how other people interview movie fans. Then we summarized our interview questions.
+### Interview questions
+1. What is your job? ...Age? ...Gender?
+2. How many times do you spend on watching movies (every day), and how many movies do you watch (every week & every month) (in theater & at home)?/ Are you a moviegoer?
+3. Which genre(s) of movie do you like most?(1-3)
+4. Do you prefer watch movies in theater or at home? (pros & cons)
+5. How do you think about the price of movie tickets?
+6. Do you go to theater by yourself? With friends? Family members? 
+7. What makes you get interested in movies? 
+8. Did your ever make friends through movie?
+9. If someone’s taste is similar to you, do you want to communicate with him/her?
+10. In spite of watching movies, what else do you do to spend your spare time?
+11. Which factor matters most to you in the theater? Seats (the environment of theater), Quality of Movies (IMAX/3D/DIGITAL), Companions, Price of tickets, Time, Location, Movie rating/ review, Other, _______
+12. Do you write movie reviews on Rotten Tomato, IMDb, Douban, or other websites? If you do, how often do you use these websites?
+13. Who will you choose to discuss with after watching movies?(classmates, friends, others) And which way do you prefer?(in person/ in online community)
 
+So I interviewed my freind-
 
 
 # WEEK3
