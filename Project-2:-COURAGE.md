@@ -1,12 +1,11 @@
-[WEEK1](#WEEK1)  
+[WEEK1](#WEEK1_Interview_and_Search)  
 [WEEK2](#WEEK2)  
 [WEEK3](#WEEK3)  
 [WEEK4](#WEEK4)  
 [WEEK5](#WEEK5)  
 [WEEK6](#WEEK6)  
 
-# WEEK1  
-# Interview and Search
+# WEEK1 Interview and Search
 
 ## Puzzle and Solution
 For this project, we are working with the COURAGE, which works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders. 
