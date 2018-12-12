@@ -1,6 +1,6 @@
 # Project 1 : Movie Club
-[WEEK 1](#WEEK 1)
-### WEEK 1
+[WEEK1](#WEEK1)
+### WEEK1
 It's the very first class that I listened to and communicated with professor and classmates. I'm totally nervous and excited. Professor Lien is very easy-going and kind. However, I can't understand some words clearly due to my poor listening ability. There are so many pages of textbook that I need to read. Go to the mattress!
 ![First Week Photo](https://github.com/YutongHan1123/643-5T/blob/master/First%20class%20Brainstorm.png)
 
