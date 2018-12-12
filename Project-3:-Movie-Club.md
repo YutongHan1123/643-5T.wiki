@@ -67,14 +67,15 @@ Jinqi interviewed 2 movie fans, we collected all information we get. Then we con
 * Need great customer service, ex: dealing with requests in no time
 
 ## Audit of Design Precedents
-1. Online Database of Films
+1. Online Database of Films  
 IMDB and Rotten Tomatoes are online database of information related to films. People could gain information quickly, but they won’t stay at these websites or app quickly, because they just gain info and decide if they want to see the movie.
-2. Readable Article Website
+2. Readable Article Website  
 CINEEMABLEND, Joblo are full of news, article analysis of movie, characters, guess about trailers. However, there’re just 5 people interact with each other under home page article.
-3. Interactive Community
+3. Interactive Community  
 Douban, Zhihu, Bilibili, Reddit are closed to hot news, new stories discussion communities. Film is too small to attract their users' eyes. But we could learn from them how to hold off-line activity. Bilibili used to hold some very successful off-line activities, like BML in this year, over 10 thousand people participated on the scene and over half a million people participate in online through watching live streaming and send “bullet subtitle”.
-4. Ticket APP
-AMC, Regal and Cinemark are concerned with making a profit off of people who are already meeting, rather than encouraging people with problems interacting to do so.  
+4. Ticket APP  
+AMC, Regal and Cinemark are concerned with making a profit off of people who are already meeting, rather than encouraging people with problems interacting to do so.    
+
 Other than precedents, We want to 
 1. Build a friendly online community with privacy policy;
 2. Encourage users to make friends through sharing movie reviews, discussions and blogs; 
@@ -88,7 +89,7 @@ After sharing our ideas with professor Lien, we received some suggestions on rev
 ### Ron
 ![](https://github.com/YutongHan1123/643-5T/blob/master/persona2.png)
 ### Dorothy
-https://github.com/YutongHan1123/643-5T/blob/master/persona3.png
+![](https://github.com/YutongHan1123/643-5T/blob/master/persona3.png)
 ## Scenarios
 ### Abby
 ![s1](https://github.com/YutongHan1123/643-5T/blob/master/s1.png)
@@ -118,8 +119,10 @@ So our purpose should be building a concrete connection among these people, to h
 ## Video
 We asked classmate Manouji and my friend Panghu for help. They are very kind! Jinqi cut the video. Unfortunately we had no time to record the voice for video.  
 [Video](https://www.youtube.com/watch?v=CvARCS-djiE&feature=youtu.be)
+[Sketch](https://github.com/YutongHan1123/643-5T/blob/master/Movie%20Club.sketch)
 ## Poster
 I sketched the poster and redesign it after getting Jinqi and Yuan's advice.
+![](https://github.com/YutongHan1123/643-5T/blob/master/movie%20lover%20poster3%20(1).png)
 
 
 ## Feedback
