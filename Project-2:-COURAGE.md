@@ -42,8 +42,7 @@ We summarized our findings from the interviews during discussion, brainstorming 
 ### 4. Incorporate VR training for police officers
 ### 5. Education in schools
 
-# WEEK2
-# Stakeholder Mapping and Personas
+# WEEK2 Stakeholder Mapping and Personas
 We worked on design thinking with the another team and law students. In this case, they [shared inspiring stories](http://www.designkit.org/methods/13), [downloaded their learnings](http://www.designkit.org/methods/12), clarified insight statements by using IDEO’s format. 
 
 ![stakeholder mapping](https://github.com/YutongHan1123/643-5T/blob/master/mapping.jpeg)
