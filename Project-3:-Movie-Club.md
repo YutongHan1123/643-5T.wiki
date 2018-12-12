@@ -45,15 +45,24 @@ So I interviewed my friend-Zhengyang Lin. He's a big fan of movies. He bought AM
 * Preferred Film Genres:  Science Fiction, Mystery (but would like to try new types) 
       (Other Information: 1- Romantic and Cometic with girlfriend; Marvel with roomates; horror, violent, action, sci-fic by himself. 2- Favorite movies: Ender’s Game, Contratiempo, Your Name [watched several times for stinger])
 * There are two reasons why he loves watching movie. 
-1. The movie, Lord of the Rings, is such an eye-opener to him.  
-2. Once he wrote a review about Spider Man: Homecoming, he gained a lot of “like” at the APP of Maoyan Movie. Since then, he began to watch the opening premiere and write a review.
+* 1. The movie, Lord of the Rings, is such an eye-opener to him.  
+* 2. Once he wrote a review about Spider Man: Homecoming, he gained a lot of “like” at the APP of Maoyan Movie. Since then, he began to watch the opening premiere and write a review.
 * Just watch trailers before going to the theater, don’t mind spoiler like Marvel or Disney 
 * Dislike online community filling with cyber-violence
 * Love the feature of screenshot of movie review on the APP and communicate with net friends
 * He is interested in watch movies freely after playing games, if he won’t spend too much time on games.
 * Opinions About the Price of Tickets: Mind the price of movie mostly, then sound effect, distance between movie theater and home, good environment.
 * In spite of movie, he prefers to play computer games, like League of Legend, Overwatch, PC games at Steam. 
-
+Jinqi interviewed 2 movie fans, we collected all information we get. Then we concluded their common points:
+* Prefer to watch romance and art films alone, while watch Marvel and Disney with friends and family;
+* Like to share and read movie reviews online, but dislike cyber-violence;
+* Like to communicate with people who share the same interests;
+* Dislike spoiler of movies;
+* In spite of watching movies, they like playing video games and reading novels in spare time;
+* Prefer to watch movies in theaters;
+* Price of tickets is considered;
+* Feel lonely when none of her/his friends in real life like the same movies as her/him;
+* Need great customer service, ex: dealing with requests in no time
 
 # WEEK3
 
