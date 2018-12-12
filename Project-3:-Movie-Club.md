@@ -81,15 +81,14 @@ Other than precedents, We want to
 3. Organize various activities related with movies, attracting users to go outside.
 
 # WEEK3 Stakeholders Personas and Scenarios
-After sharing our ideas with professor Lien, we received some suggestions on revision. She thinks we could do that, but we need to concentrate on the community part, not just the activity part. Because we want to attract people who can't meet friends having the same interest as them. Maybe we wanted to attract too many movie fans. Based on her advice, we did stakeholder mapping, personas, and scenarios. By the way, I drew faster compared with the beginning of the semester.
-## Stakeholder Mapping
-### Abby
-### Ron
-### Dorothy
+After sharing our ideas with professor Lien, we received some suggestions on revision. She thinks we could do that, but we need to concentrate on the community part, not just the activity part. Because we want to attract people who can't meet friends having the same interest as them. Maybe we wanted to attract too many movie fans. Based on her advice, we did stakeholder mapping, personas, and scenarios. By the way, I drew faster compared with the beginning of the semester.  
 ## Personas
 ### Abby
+![](https://github.com/YutongHan1123/643-5T/blob/master/persona1.png)
 ### Ron
+![](https://github.com/YutongHan1123/643-5T/blob/master/persona2.png)
 ### Dorothy
+https://github.com/YutongHan1123/643-5T/blob/master/persona3.png
 ## Scenarios
 ### Abby
 ![s1](https://github.com/YutongHan1123/643-5T/blob/master/s1.png)
@@ -117,7 +116,7 @@ We redefine our target audiences-delete people who are care about the price of t
 In the first project, we mainly attracted users by cheap or free tickets. But in fact, the pain point of our key audiences is that it is hard for them to find people who are sharing the interests of the movie in real life.
 So our purpose should be building a concrete connection among these people, to help them get together in real life.
 ## Video
-We asked classmate Manouji and my friend Panghu for help. They are very kind! Jinqi cut the video. Unfortunately we had no time to record the voice for video.
+We asked classmate Manouji and my friend Panghu for help. They are very kind! Jinqi cut the video. Unfortunately we had no time to record the voice for video.  
 [Video](https://www.youtube.com/watch?v=CvARCS-djiE&feature=youtu.be)
 ## Poster
 I sketched the poster and redesign it after getting Jinqi and Yuan's advice.
