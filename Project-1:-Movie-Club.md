@@ -1,14 +1,19 @@
 # Project 1 : Movie Club
 [WEEK1](#WEEK1)
+[WEEK2](#WEEK2)
+[WEEK3](#WEEK3)
+[WEEK4](#WEEK4)
+[WEEK5](#WEEK5)
+[WEEK6](#WEEK6)
 ### WEEK1
 It's the very first class that I listened to and communicated with professor and classmates. I'm totally nervous and excited. Professor Lien is very easy-going and kind. However, I can't understand some words clearly due to my poor listening ability. There are so many pages of textbook that I need to read. Go to the mattress!
 ![First Week Photo](https://github.com/YutongHan1123/643-5T/blob/master/First%20class%20Brainstorm.png)
 
-### WEEK 2
+### WEEK2
 I spent a lot of time on reading several chapters of textbook. Some sentences from that is hard to fully understand and master. I think that's mainly because the author is an American. Cairo's books like the Functional Art is more easy for me to read because of less complex grammar and jokes. But the book indeed brings some basic principles and concepts concerning UX Design. In class, we did concept mapping and clustering to create and group different communities. Then, Jinqi, Yuan, Hal and I were interested on mental health at the same time, so that we became a group to deal with our project about mental health. To be more specific, we decided to focus on Social Media Fatigue and Social Media Addiction. We wrote down several features and characteristics. After discussion, we thought that's better for us to read some articles, researches about SMF and SMA. 
 ![Features and Characteristics](https://github.com/YutongHan1123/643-5T/blob/master/1973726939.jpg)
 
-### WEEK 3
+### WEEK3
 After discussion, our team name is called as the Social Alliance Team, sounds easy to remember, right? :)
 I have gone through several websites like [中国知网](http://www.cnki.net/), [万方数据库](http://www.wanfangdata.com.cn/index.html), [百度学术](https://xueshu.baidu.com/) to be well informed about SMF and SMA. After reading 31 articles, I found there's several scales for us to use:
 
@@ -21,7 +26,7 @@ I have gone through several websites like [中国知网](http://www.cnki.net/), 
 The first one and second one are pretty older and authoritative in this field. The third one is recently developed and pointed to Facebook. After discussion, we believe the second one, which is original and worldwide is the most suitable for us to select people who have Social Media Addiction. Because we could test people from different countries due to the authoritative translation of IAT.
 ![IAT Questionaire](https://github.com/YutongHan1123/643-5T/blob/master/IAT%20Questionire.png)
 
-### WEEK 4
+### WEEK4
 During this week, we planed interviews. Because we put our test in all kinds of websites and our social media apps. We received over 100 people's answers, and some of them are social media addicts. We discussed the questions that we should ask. And to be more specific, I want to explore more, just like the difference between social media addicts and computer game addicts.
 Questions everyone must ask:
 1. What is your job? ...Age? ...Gender?
@@ -46,7 +51,7 @@ I summarized the most important characteristics from my interviewers, which form
 ![Mary](https://github.com/YutongHan1123/643-5T/blob/master/251485944.jpg)
 ![mapping](https://github.com/YutongHan1123/643-5T/blob/master/1621273140.jpg)
 
-### WEEK 5
+### WEEK5
 This week we discussed and dealt with the user flow and prototype. In the beginning, I wanted to make super cool and fantastic prototype, ignoring the suggestion of little to no styling/color/typography. My teammates dissuaded me from doing that. And they did the right thing. We don't have enough time to fix it perfectly. After shortly discussion, we defined four important key elements.
 
 
@@ -87,7 +92,7 @@ Except the work we did together. I drew the storyboard by APP-SKETCH on iPad. It
 ![](https://github.com/YutongHan1123/643-5T/blob/master/5.jpg)
 ![](https://github.com/YutongHan1123/643-5T/blob/master/6.jpg)
 ![](https://github.com/YutongHan1123/643-5T/blob/master/7.jpg)
-### WEEK 6
+### WEEK6
 After deep communication in class, we received a sea of valid suggestion from classmates and professors. There are several points we recorded:
 1. Searching by ….Friends & New Movies/ Search bar on first screen / Feature to invite people;
 2. Creating an independent section for users of Movie Club; (Good Seats!)
