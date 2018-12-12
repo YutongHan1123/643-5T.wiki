@@ -39,7 +39,18 @@ We did some researches to see how other people interview movie fans. Then we sum
 12. Do you write movie reviews on Rotten Tomato, IMDb, Douban, or other websites? If you do, how often do you use these websites?
 13. Who will you choose to discuss with after watching movies?(classmates, friends, others) And which way do you prefer?(in person/ in online community)
 
-So I interviewed my freind-
+So I interviewed my friend-Zhengyang Lin. He's a big fan of movies. He bought AMC membership and he went to theater 9 times last month. After the interview, I received some useful information.
+#### Graduate student, learning Electrical and Computer Engineering, 22 years old, male
+* Frequency of Watching Movies: 4 - 5 films at the theater, 10 films at home per month
+* Preferred Film Genres:  Science Fiction, Mystery (but would like to try new types) 
+      (Other Information: 1- Romantic and Cometic with girlfriend; Marvel with roomates; horror, violent, action, sci-fic by himself. 2- Favorite movies: Ender’s Game, Contratiempo, Your Name [watched several times for stinger])
+* There are two reasons why he loves watching movie. 1. The movie, Lord of the Rings, is such an eye-opener to him.  2. Once he wrote a review about Spider Man: Homecoming, he gained a lot of “like” at the APP of Maoyan Movie. Since then, he began to watch the opening premiere and write a review.
+* Just watch trailers before going to the theater, don’t mind spoiler like Marvel or Disney 
+* Dislike online community filling with cyber-violence
+* Love the feature of screenshot of movie review on the APP and communicate with net friends
+* He is interested in watch movies freely after playing games, if he won’t spend too much time on games.
+* Opinions About the Price of Tickets: Mind the price of movie mostly, then sound effect, distance between movie theater and home, good environment.
+* In spite of movie, he prefers to play computer games, like League of Legend, Overwatch, PC games at Steam. 
 
 
 # WEEK3
