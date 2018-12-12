@@ -105,6 +105,7 @@ This week we met several times for presentation. We're little afraid of lousy pe
 ![u f](https://github.com/YutongHan1123/643-5T/blob/master/user%20flow.png)
 ## Prototype
 [prototype video](https://github.com/YutongHan1123/643-5T/blob/master/movieclub-userflow.mp4)
+[Sketch](https://github.com/YutongHan1123/643-5T/blob/master/Movie%20Club.sketch)
 
 
 ## First Presentation
@@ -120,7 +121,7 @@ So our purpose should be building a concrete connection among these people, to h
 ## Video
 We asked classmate Manouji and my friend Panghu for help. They are very kind! Jinqi cut the video. Unfortunately we had no time to record the voice for video.  
 [Video](https://www.youtube.com/watch?v=CvARCS-djiE&feature=youtu.be)
-[Sketch](https://github.com/YutongHan1123/643-5T/blob/master/Movie%20Club.sketch)
+
 ## Poster
 I sketched the poster and redesign it after getting Jinqi and Yuan's advice.
 ![](https://github.com/YutongHan1123/643-5T/blob/master/movie%20lover%20poster3%20(1).png)
