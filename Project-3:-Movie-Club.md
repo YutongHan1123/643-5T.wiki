@@ -1,7 +1,7 @@
 [WEEK1 Discussion and Ideas](#WEEK1-Discussion-and-Ideas)  
 [WEEK2 Interview and Search](#WEEK2-Interview-and-Search)  
 [WEEK3 Stakeholders Personas and Scenarios](#WEEK3-Stakeholders-Personas-and-Scenarios)  
-[WEEK4 User flow, Prototype and First Presentation](#WEEK4-User-flow,-Prototype-and-First-Presentation)  
+[WEEK4 User flow, Prototype and First Presentation](#WEEK4-User-flow-Prototype-and-First-Presentation)  
 [WEEK5 Final Presentation](#WEEK5-Final-Presentation) 
 
 # WEEK1 Discussion and Ideas
