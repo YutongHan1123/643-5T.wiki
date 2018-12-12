@@ -1,7 +1,8 @@
 [WEEK1 Discussion and Ideas](#WEEK1-Discussion-and-Ideas)  
 [WEEK2 Interview and Search](#WEEK2-Interview-and-Search)  
 [WEEK3 Stakeholders Personas and Scenarios](#WEEK3-Stakeholders-Personas-and-Scenarios)  
-[WEEK4 Final Concept: Themis](#WEEK4-Final-Concept-Themis) 
+[WEEK4 User flow, Prototype and First Presentation](#WEEK4-User-flow,-Prototype-and-First-Presentation)
+[WEEK5 Final Presentation](#WEEK5-Final-Presentation) 
 
 # WEEK1 Discussion and Ideas
 This week we talked with each other on Wechat, then we found that we need some advice from our professor Lien. Because we are all Chinese, and American movie situation is entirely different of Chinese's. In China, theaters are full of people. You could see China plays the most crucial role of international box office revenue. 
