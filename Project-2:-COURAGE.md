@@ -5,7 +5,8 @@
 [WEEK5](#WEEK5)  
 [WEEK6](#WEEK6)  
 
-# WEEK1 Interview and Search
+# WEEK1  
+# Interview and Search
 
 ## Puzzle and Solution
 For this project, we are working with the COURAGE, which works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders. 
@@ -42,7 +43,8 @@ We summarized our findings from the interviews during discussion, brainstorming 
 ### 4. Incorporate VR training for police officers
 ### 5. Education in schools
 
-# WEEK2 Stakeholder Mapping and Personas
+# WEEK2
+# Stakeholder Mapping and Personas
 We worked on design thinking with the another team and law students. In this case, they [shared inspiring stories](http://www.designkit.org/methods/13), [downloaded their learnings](http://www.designkit.org/methods/12), clarified insight statements by using IDEO’s format. 
 
 ![stakeholder mapping](https://github.com/YutongHan1123/643-5T/blob/master/mapping.jpeg)
