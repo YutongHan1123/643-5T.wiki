@@ -5,7 +5,7 @@
 
 # WEEK 1
 This week we talked with each other on Wechat, then we found that we need some advice from our professor Lien. Because we are all Chinese, and American movie situation is entirely different of Chinese's. In China, theaters are full of people. You could see China plays the most crucial role of international box office revenue. 
-> The international growth was led by China, which rebounded last year after a slowdown in 2016, when the market was hurt by subpar films and governmental scrutiny of fraudulent box office data, among other issues. Revenue in China was up 20% to $7.9 billion, making it the largest market outside the U.S. and Canada.
+> The international growth was led by China, which rebounded last year after a slowdown in 2016, when the market was hurt by subpar films and governmental scrutiny of fraudulent box office data, among other issues. Revenue in China was up 20% to $7.9 billion, making it the largest market outside the U.S. and Canada.  
 > A variety of factors helped the Chinese market, among them an improvement in the performance of local productions, led by the blockbuster "Wolf Warrior 2," which grossed more than $850 million there. The about-face is a welcome sign for Hollywood studios, which in recent years have increasingly tailored their movies to appeal to Chinese audiences.
 
 
