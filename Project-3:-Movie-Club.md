@@ -1,6 +1,6 @@
 [WEEK1 Discussion and Ideas](#WEEK1-Discussion-and-Ideas)  
 [WEEK2 Interview and Search](#WEEK2-Interview-and-Search)  
-[WEEK3 Scenarios & User Flows](#WEEK3-Scenarios--User-Flows)  
+[WEEK3 Stakeholders Personas and Scenarios](#WEEK3-Stakeholders-Personas-and-Scenarios)  
 [WEEK4 Final Concept: Themis](#WEEK4-Final-Concept-Themis) 
 
 # WEEK1 Discussion and Ideas
