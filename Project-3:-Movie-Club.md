@@ -16,9 +16,9 @@ We could conclude that the Chinese are a big fan of movies. However, the situati
 > Cinemas, more than ever, find themselves competing for the attention of American consumers who are saturated with entertainment options — including professional sports, video games and mobile- and home-viewing options [for film and television](http://www.latimes.com/entertainment/envelope/cotown/la-et-01013-ct-ott-mania-20151229-story.html).
 
 > In 2017, global home entertainment consumer spending increased by 11% to $47.8 billion, and in the United States, the home entertainment market increased 5% from 2016 to $20.5 billion. Other [findings](https://www.mediaplaynews.com/mpaa-report-worldwide-consumer-theatrical-and-home-entertainment-spending-reached-88-4-billion-in-2017/):
-* The number of subscriptions to online video services around the world grew to 446.8 million in 2017 – a 33 percent increase compared to 2016.
-* Online video content viewing in the United States continued to increase in 2017, reaching 167.5 billion views and transactions – a 41 percent jump compared to 2016.
-* Americans now spend 49 percent of their media time on a digital platform.
+> * The number of subscriptions to online video services around the world grew to 446.8 million in 2017 – a 33 percent increase compared to 2016.
+> * Online video content viewing in the United States continued to increase in 2017, reaching 167.5 billion views and transactions – a 41 percent jump compared to 2016.
+> * Americans now spend 49 percent of their media time on a digital platform.
 # WEEK 2 Interview and Search
 
 
