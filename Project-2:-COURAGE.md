@@ -44,7 +44,37 @@ We summarized our findings from the interviews during discussion, brainstorming 
 
 # WEEK2 Stakeholder Mapping and Personas
 We worked on design thinking with the another team and law students. In this case, they [shared inspiring stories](http://www.designkit.org/methods/13), [downloaded their learnings](http://www.designkit.org/methods/12), clarified insight statements by using IDEO’s format. 
-
 ![stakeholder mapping](https://github.com/YutongHan1123/643-5T/blob/master/mapping.jpeg)
 ![Insight statement](https://github.com/YutongHan1123/643-5T/blob/master/interectionlity.jpeg)
-![Persona](https://github.com/YutongHan1123/643-5T/blob/master/persona.jpeg)
+![Persona](https://github.com/YutongHan1123/643-5T/blob/master/persona.jpeg)  
+
+Now that we had an idea of where we wanted our product to go, we created scenarios and user flows. This helped us see how our product would actually be used and map out the user’s journey.
+
+Our next step will be to create prototypes.
+
+ 
+
+Scenario #1: Victim
+In this scenario, the victim is using Themis to compile evidence (audio, photo, video, text) and look through informational resources. If the victim wants to, they have to option to submit then abuser’s name to a matching system to see if this person has been reported before. The victim has the option to submit information to law enforcement so that a case is opened. The victim would get a notification that the information they submitted has been received.
+
+Design Document_ Domestic 1.jpg
+
+f1.jpg
+
+ 
+
+ 
+
+Scenario #2: Law Enforcement
+In this scenario, the officer receives a notification for a new case via Themis and can review the information before speaking in person with the victim. The officer checks off that he has received the information once he reviews it. After meeting with the victim, the officer fills out the checklist containing details about the situation through Themis (which can be reviewed on a computer, as well) and data is sent to a database.
+
+Design Document_ Domestic 2.jpg
+
+f2.jpg
+
+ 
+
+ 
+
+Scenario #3: Advocate
+In this scenario, the advocate receives a notification of a new case and can review the case details. The advocate communicates with the victim about the situation and later receives a checklist of the victim’s needs, such as help buying food or finding a job. The advocate uses Themis to communicate with other advocacy groups to find resources for the victim. The advocate communicates back with the victim and refers them to the best place for help.
