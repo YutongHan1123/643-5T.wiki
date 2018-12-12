@@ -1,5 +1,5 @@
 [WEEK1 Interview and Search](#WEEK1-Interview-and-Search)  
-[WEEK2](#WEEK2)  
+[WEEK2 Stakeholder Mapping and Personas](#WEEK2-Stakeholder-Mapping-and-Personas)  
 [WEEK3](#WEEK3)  
 [WEEK4](#WEEK4)  
 [WEEK5](#WEEK5)  
