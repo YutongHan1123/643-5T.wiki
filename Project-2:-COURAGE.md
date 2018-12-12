@@ -1,9 +1,7 @@
 [WEEK1 Interview and Search](#WEEK1-Interview-and-Search)  
 [WEEK2 Stakeholder Mapping and Personas](#WEEK2-Stakeholder-Mapping-and-Personas)  
 [WEEK3 Scenarios & User Flows](#WEEK3-Scenarios--User-Flows)  
-[WEEK4 Final Concept: Themis](#WEEK4-Final-Concept:-Themis)  
-[WEEK5](#WEEK5)  
-[WEEK6](#WEEK6)  
+[WEEK4 Final Concept: Themis](#WEEK4-Final-Concept-Themis) 
 
 # WEEK1 Interview and Search
 
@@ -77,136 +75,136 @@ In this scenario, the advocate receives a notification of a new case and can rev
 
 # WEEK4 Final Concept: Themis
 
-Project Overview
-Purpose
+## Project Overview
+### Purpose
 The purpose of this project is to design solutions to further COURAGE’s work regarding domestic violence and sexual assault in the United States.
 
-Objective
+### Objective
 The main audience for our website/app, Themis, is advocates and victims. We also have components that can be used by law enforcement. Themis has the opportunity to continue growing and adapt to the audience’s needs as we add elements to it based on feedback that we would receive via surveys.
 The main goals are:
 
-Facilitate communication between victims, advocates, and law enforcement
-Organization management
-Improve law enforcement practices by making certain tasks (such as filling out checklists after speaking with a victim) user friendly
-Research
-Audit of Design Precedents
-http://www.ncadv.org/
-https://vawnet.org/sc/
-National Domestic Violence Hotline
-Women’s Fund Miami
-NoonLight App (formerly SafeTrek)
-ICE BlackBox (App that records video)
-BrightSky (App that helps with documentation. Available in English, Urdu, Punjabi and Polish.)
-Circle of 6
-Callisto
-PPsafety App–a personal defense APP
-add family, boyfriend or best friends to be emergency. When you ask for help for self protection, they will receive the message of alarm at the first time
-preset a duration and PPsafety will track the location through GPS. After the end of the pre-setting time if you don’t end the program, PPsafety will automatically send a SMS to emergency contacts
-In case of emergency, PPsafety will automatically activate the recording function of the phone. It records the sounds and provides an evidence for the police if there is something unexpected.
-If you can’t speak in an emergency situation, PPsafety will send messages to emergency contacts with on click.
-Competitive Analysis
+1. Facilitate communication between victims, advocates, and law enforcement
+2. Organization management
+3. Improve law enforcement practices by making certain tasks (such as filling out checklists after speaking with a victim) user friendly  
+## Research
+### Audit of Design Precedents
+1. [http://www.ncadv.org/](http://www.ncadv.org/)
+2. [http://www.ncadv.org/](http://www.ncadv.org/)
+3. National Domestic Violence Hotline
+4. Women’s Fund Miami
+5. NoonLight App (formerly SafeTrek)
+7. ICE BlackBox (App that records video)
+8. BrightSky (App that helps with documentation. Available in English, Urdu, Punjabi and Polish.)
+9. Circle of 6
+10. Callisto
+11. PPsafety App–a personal defense APP
+* add family, boyfriend or best friends to be emergency. When you ask for help for self protection, they will receive the message of alarm at the first time
+* preset a duration and PPsafety will track the location through GPS. After the end of the pre-setting time if you don’t end the program, PPsafety will automatically send a SMS to emergency contacts
+* In case of emergency, PPsafety will automatically activate the recording function of the phone. It records the sounds and provides an evidence for the police if there is something unexpected.
+* If you can’t speak in an emergency situation, PPsafety will send messages to emergency contacts with on click.
+## Competitive Analysis
 Many of our competitors offer ways to compile evidence or to have emergency contacts. Some services, such as the Callisto Project, were limited to helping victims on College campuses. All of these products are focused on the victim. Themis will be different because it focuses on being useful for victims, advocates, and law enforcement.
 
-Stakeholders
+## Stakeholders
 Key Stakeholders: law enforcement, policy makers, advocacy leaders, community
 
 
-User Interviews and Observations
-Interview Questions
+## User Interviews and Observations
+### Interview Questions
 What are some obstacles that advocates are coming across in helping victims?
 What could law enforcement do better?
 What are communities doing? What is the overall sentiment?
 What is law enforcement training like on this issue?
 
-Interview Findings and Observations
+### Interview Findings and Observations
 Interviewees: Rosie Hidalgo, Caitlyn Burnitis, Simone Smith
 
-Summary of Research Findings
+### Summary of Research Findings
 Then synthesize your findings after conducting the interview here.
 
-There are some gaps between victims and police service.
-Some communities created websites to provide special collection of resources about domestic and sexual violence.
-Forms of designing could be video games, virtual reality, mobile application, and website.
-Stakeholder could be people who are new to the community, police officers, etc.
-Examples of accidents should be included in the resource collection.
-Designing goals could be improving visual attraction and interaction, and training police officers or potential victims.
-Surveys of communities and police officers should be done.
-80% of assault is by someone you know
-Domestic Violence often gets passed down from generation to generation
-Only 15% of police officers are women
-Department of Justice has granted $10 million in grants to police departments if they follow certain conditions. The Department of Justice can investigate them.
-Less than 50% of departments have protocols on accountability. This undermines community trust.
-Creation of community toolkits: helps residents know what to ask, if their police department has protocols in place, familiarization with the 8 principles about gender bias, etc.
-Community involvement plays a big role. There needs to be changes from within the police departments and from the community, including mobilizing men to hold other men accountable and teaching youth about healthy relationships.
-Inter-American Commission on Human Rights applies to the Americas and has helped bring reform and recommendations about good practices. It has helped influence other countries around the world.
-Law enforcement doesn’t always fill out checklists right after speaking with the victim.
-Audience
+1. There are some gaps between victims and police service.
+2. Some communities created websites to provide special collection of resources about domestic and sexual violence.
+3. Forms of designing could be video games, virtual reality, mobile application, and website.
+4. Stakeholder could be people who are new to the community, police officers, etc.
+5. Examples of accidents should be included in the resource collection.
+6. Designing goals could be improving visual attraction and interaction, and training police officers or potential victims.
+7. Surveys of communities and police officers should be done.
+8. 80% of assault is by someone you know
+9. Domestic Violence often gets passed down from generation to generation
+10. Only 15% of police officers are women
+11. Department of Justice has granted $10 million in grants to police departments if they follow certain conditions. The Department of Justice can investigate them.
+12. Less than 50% of departments have protocols on accountability. This undermines community trust.
+13. Creation of community toolkits: helps residents know what to ask, if their police department has protocols in place, familiarization with the 8 principles about gender bias, etc.
+14. Community involvement plays a big role. There needs to be changes from within the police departments and from the community, including mobilizing men to hold other men accountable and teaching youth about healthy relationships.
+15. Inter-American Commission on Human Rights applies to the Americas and has helped bring reform and recommendations about good practices. It has helped influence other countries around the world.
+16. Law enforcement doesn’t always fill out checklists right after speaking with the victim.
+## Audience
 Our audiences are victims of domestic violence and sexual assault, advocates, and law enforcement.
 
-Personas
-Persona Name
+## Personas
+### Persona Name
 Gina, Advocacy Leader
 
 
-Concept Map
+## Concept Map
 
 
-Requirements Definition
-User Scenarios (Context Scenarios)
-Victim recorded video of the abuser hurting them and wants a safe place to keep it.
-Law enforcement officer is speaking with a victim at the scene. He pulls up Themis as he is talking the them to start checking off information and putting in notes. This makes his job much easier and quicker since he doesn’t have to wait to get back to a computer.
-Advocates are using Themis to speak to each other and collaborate on helping a particular victim.
-Advocates are communicating via Themis about planning a fundraising event.
-Advocates use Themis to access an ongoing list of available resources.
-The victim is reading up on information relating to domestic violence. They are looking at surveys and data to understand if their situation would be considered domestic violence and where they can go for help
-Law enforcement is looking at new trainings available in their department.
-Advocates are using Themis to read up on policies to help their cases.
-Scenario Name: Victim
+## Requirements Definition
+### User Scenarios (Context Scenarios)
+1. Victim recorded video of the abuser hurting them and wants a safe place to keep it.
+2. Law enforcement officer is speaking with a victim at the scene. He pulls up Themis as he is talking the them to start checking off information and putting in notes. This makes his job much easier and quicker since he doesn’t have to wait to get back to a computer.
+3. Advocates are using Themis to speak to each other and collaborate on helping a particular victim.
+4. Advocates are communicating via Themis about planning a fundraising event.
+5. Advocates use Themis to access an ongoing list of available resources.
+6. The victim is reading up on information relating to domestic violence. They are looking at surveys and data to understand if their situation would be considered domestic violence and where they can go for help
+7. Law enforcement is looking at new trainings available in their department.
+8. Advocates are using Themis to read up on policies to help their cases.
+### Scenario Name: Victim
 Design Document_ Domestic 1.jpg
 
 In this scenario, the victim is using Themis to compile evidence (audio, photo, video, text) and look through informational resources. If the victim wants to, they have to option to submit then abuser’s name to a matching system to see if this person has been reported before. The victim has the option to submit information to law enforcement so that a case is opened. The victim would get a notification that the information they submitted has been received.
 
-Scenario Name: Law Enforcement
+### Scenario Name: Law Enforcement
 Design Document_ Domestic 2.jpg
 
 In this scenario, the officer receives a notification for a new case via Themis and can review the information before speaking in person with the victim. The officer checks off that he has received the information once he reviews it. After meeting with the victim, the officer fills out the checklist containing details about the situation through Themis (which can be reviewed on a computer, as well) and data is sent to a database.
 
-Scenario Name: Advocate
+### Scenario Name: Advocate
 Design Document_ Domestic 3.jpg
 
 In this scenario, the advocate receives a notification of a new case and can review the case details. The advocate communicates with the victim about the situation and later receives a checklist of the victim’s needs, such as help buying food or finding a job. The advocate uses Themis to communicate with other advocacy groups to find resources for the victim. The advocate communicates back with the victim and refers them to the best place for help.
 
-Requirements (Design Considerations)
-Easy way to communicate
-Security
-Privacy
-Checklist creation
-Submission
-Compiling/aggregating capability
-Easy to read resources
-Color scheme
-Matching system
-Key Functionality
+## Requirements (Design Considerations)
+1. Easy way to communicate
+2. Security
+3. Privacy
+4. Checklist creation
+5. Submission
+6. Compiling/aggregating capability
+7. Easy to read resources
+8. Color scheme
+9. Matching system
+### Key Functionality
 Users will be able to:
 
-Look up resources, policies, and similar cases
-Use a name-matching service to see if the abuser has been charged before
-Communicate with advocates, victims, and law enforcement
-Fill out and create checklists
-Collaborate
-Send and receive information and messages
-Send information to a database
-Compile evidence
-Be able to select which evidence to share
-Design Framework
-User Flows
-Task Name: Victim reports
+1. Look up resources, policies, and similar cases
+2. Use a name-matching service to see if the abuser has been charged before
+3. Communicate with advocates, victims, and law enforcement
+4. Fill out and create checklists
+5. Collaborate
+6. Send and receive information and messages
+7. Send information to a database
+8. Compile evidence
+9. Be able to select which evidence to share
+## Design Framework
+### User Flows
+#### Task Name: Victim reports
 
-Task Name: Law Enforcement receives notification and completes checklist
+#### Task Name: Law Enforcement receives notification and completes checklist
 
 
-Task Name: Advocate communicates helpful resources to victim
+#### Task Name: Advocate communicates helpful resources to victim
 
 
 Visual Mockups & Prototype
-This prototype can be viewed in action at https://youtu.be/jtQt7NAGLlk
+This prototype can be viewed in action at [https://youtu.be/jtQt7NAGLlk](https://youtu.be/jtQt7NAGLlk)
