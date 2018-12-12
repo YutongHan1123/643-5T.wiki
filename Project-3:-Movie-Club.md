@@ -52,7 +52,8 @@ So I interviewed my friend-Zhengyang Lin. He's a big fan of movies. He bought AM
 * Love the feature of screenshot of movie review on the APP and communicate with net friends
 * He is interested in watch movies freely after playing games, if he won’t spend too much time on games.
 * Opinions About the Price of Tickets: Mind the price of movie mostly, then sound effect, distance between movie theater and home, good environment.
-* In spite of movie, he prefers to play computer games, like League of Legend, Overwatch, PC games at Steam. 
+* In spite of movie, he prefers to play computer games, like League of Legend, Overwatch, PC games at Steam.   
+
 Jinqi interviewed 2 movie fans, we collected all information we get. Then we concluded their common points:
 * Prefer to watch romance and art films alone, while watch Marvel and Disney with friends and family;
 * Like to share and read movie reviews online, but dislike cyber-violence;
