@@ -92,13 +92,19 @@ After sharing our ideas with professor Lien, we received some suggestions on rev
 ### Dorothy
 ## Scenarios
 ### Abby
+![s1](https://github.com/YutongHan1123/643-5T/blob/master/s1.png)
 ### Ron
+![s2](https://github.com/YutongHan1123/643-5T/blob/master/s2.png)
 ### Dorothy
+![s3](https://github.com/YutongHan1123/643-5T/blob/master/s3.png)
 
 # WEEK4 User flow, Prototype and First Presentation
 This week we met several times for presentation. We're little afraid of lousy performance. So we observed precedents' app's details to redesign the continued perfection of our app. Jinqi is very tired recently and she spent a lot of time on our project.
 ## User Flow
+![u f](https://github.com/YutongHan1123/643-5T/blob/master/user%20flow.png)
 ## Prototype
+![](https://github.com/YutongHan1123/643-5T/blob/master/movieclub-userflow.mp4)
+
 
 ## First Presentation
 We gained some valid advice from Lien and classmates. Lien suggested us to delete Ron- a movie fan comes to off-line activity for discounts, which is not our core target audience. By the way, I'm a little hate drawing. Primarily I need to change the purpose and activity from Ron. And classmate suggested us to reduce some functions. The interface is too complex to concentrate on our key functions-community and weekly activity.
