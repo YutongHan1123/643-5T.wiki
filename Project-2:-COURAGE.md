@@ -1,6 +1,6 @@
 [WEEK1 Interview and Search](#WEEK1-Interview-and-Search)  
 [WEEK2 Stakeholder Mapping and Personas](#WEEK2-Stakeholder-Mapping-and-Personas)  
-[WEEK3](#WEEK3)  
+[WEEK3 Scenarios & User Flows](#WEEK3-Scenarios-&-User-Flows)  
 [WEEK4](#WEEK4)  
 [WEEK5](#WEEK5)  
 [WEEK6](#WEEK6)  
