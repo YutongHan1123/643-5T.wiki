@@ -3,7 +3,7 @@
 [WEEK3 Scenarios & User Flows](#WEEK3-Scenarios--User-Flows)  
 [WEEK4 Final Concept: Themis](#WEEK4-Final-Concept-Themis) 
 
-# WEEK 1 Discussion and Ideas
+# WEEK1 Discussion and Ideas
 This week we talked with each other on Wechat, then we found that we need some advice from our professor Lien. Because we are all Chinese, and American movie situation is entirely different of Chinese's. In China, theaters are full of people. You could see China plays the most crucial role of international box office revenue. 
 > The international growth was led by China, which rebounded last year after a slowdown in 2016, when the market was hurt by subpar films and governmental scrutiny of [fraudulent box office data](http://www.latimes.com/entertainment/envelope/cotown/la-et-ct-china-film-ip-man-3-fraud-20160318-story.html), among other issues. Revenue in China was up 20% to $7.9 billion, making it the largest market outside the U.S. and Canada.  
 
@@ -19,14 +19,14 @@ We could conclude that the Chinese are a big fan of movies. However, the situati
 > * The number of subscriptions to online video services around the world grew to 446.8 million in 2017 – a 33 percent increase compared to 2016.
 > * Online video content viewing in the United States continued to increase in 2017, reaching 167.5 billion views and transactions – a 41 percent jump compared to 2016.
 > * Americans now spend 49 percent of their media time on a digital platform.
-# WEEK 2 Interview and Search
+# WEEK2 Interview and Search
 
 
 
-# WEEK 3
+# WEEK3
 
 
-# WEEK 4
+# WEEK4
 For project 3, we literally redid everything in the design process, so we went through a really rough time at the end of this semester! But we finally make it!
 
 Redefine Target Audiences
