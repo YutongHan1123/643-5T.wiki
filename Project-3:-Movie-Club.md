@@ -44,7 +44,9 @@ So I interviewed my friend-Zhengyang Lin. He's a big fan of movies. He bought AM
 * Frequency of Watching Movies: 4 - 5 films at the theater, 10 films at home per month
 * Preferred Film Genres:  Science Fiction, Mystery (but would like to try new types) 
       (Other Information: 1- Romantic and Cometic with girlfriend; Marvel with roomates; horror, violent, action, sci-fic by himself. 2- Favorite movies: Ender’s Game, Contratiempo, Your Name [watched several times for stinger])
-* There are two reasons why he loves watching movie. 1. The movie, Lord of the Rings, is such an eye-opener to him.  2. Once he wrote a review about Spider Man: Homecoming, he gained a lot of “like” at the APP of Maoyan Movie. Since then, he began to watch the opening premiere and write a review.
+* There are two reasons why he loves watching movie. 
+1. The movie, Lord of the Rings, is such an eye-opener to him.  
+2. Once he wrote a review about Spider Man: Homecoming, he gained a lot of “like” at the APP of Maoyan Movie. Since then, he began to watch the opening premiere and write a review.
 * Just watch trailers before going to the theater, don’t mind spoiler like Marvel or Disney 
 * Dislike online community filling with cyber-violence
 * Love the feature of screenshot of movie review on the APP and communicate with net friends
