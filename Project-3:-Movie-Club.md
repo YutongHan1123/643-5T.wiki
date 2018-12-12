@@ -1,7 +1,7 @@
 [WEEK1 Discussion and Ideas](#WEEK1-Discussion-and-Ideas)  
 [WEEK2 Interview and Search](#WEEK2-Interview-and-Search)  
 [WEEK3 Stakeholders Personas and Scenarios](#WEEK3-Stakeholders-Personas-and-Scenarios)  
-[WEEK4 User flow, Prototype and First Presentation](#WEEK4-User-flow,-Prototype-and-First-Presentation)
+[WEEK4 User flow, Prototype and First Presentation](#WEEK4-User-flow,-Prototype-and-First-Presentation)  
 [WEEK5 Final Presentation](#WEEK5-Final-Presentation) 
 
 # WEEK1 Discussion and Ideas
@@ -99,6 +99,7 @@ After sharing our ideas with professor Lien, we received some suggestions on rev
 This week we met several times for presentation. We're little afraid of lousy performance. So we observed precedents' app's details to redesign the continued perfection of our app. Jinqi is very tired recently and she spent a lot of time on our project.
 ## User Flow
 ## Prototype
+
 ## First Presentation
 We gained some valid advice from Lien and classmates. Lien suggested us to delete Ron- a movie fan comes to off-line activity for discounts, which is not our core target audience. By the way, I'm a little hate drawing. Primarily I need to change the purpose and activity from Ron. And classmate suggested us to reduce some functions. The interface is too complex to concentrate on our key functions-community and weekly activity.
 
@@ -109,7 +110,12 @@ For project 3, we literally redid everything in the design process, so we went t
 We redefine our target audiences-delete people who are care about the price of ticket.
 In the first project, we mainly attracted users by cheap or free tickets. But in fact, the pain point of our key audiences is that it is hard for them to find people who are sharing the interests of the movie in real life.
 So our purpose should be building a concrete connection among these people, to help them get together in real life.
-With our new purpose, we found three key stakeholders. Thanks to Jinqi who had worked in a big video platform, iQIYI， in China so she, in fact, knew many people who can be our stakeholders!
+## Video
+We asked classmate Manouji and my friend Panghu for help. They are very kind! Jinqi cut the video. Unfortunately we had no time to record the voice for video.
+[Video](https://www.youtube.com/watch?v=CvARCS-djiE&feature=youtu.be)
+## Poster
+I sketched the poster and redesign it after getting Jinqi and Yuan's advice.
+
 
 ## Feedback
 1. How to attract the first 500 users? (maybe visualize the function of "screenshot sharing" could be a way)
