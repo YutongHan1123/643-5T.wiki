@@ -155,20 +155,6 @@ Gina, Advocacy Leader
 6. The victim is reading up on information relating to domestic violence. They are looking at surveys and data to understand if their situation would be considered domestic violence and where they can go for help
 7. Law enforcement is looking at new trainings available in their department.
 8. Advocates are using Themis to read up on policies to help their cases.
-### Scenario Name: Victim
-Design Document_ Domestic 1.jpg
-
-In this scenario, the victim is using Themis to compile evidence (audio, photo, video, text) and look through informational resources. If the victim wants to, they have to option to submit then abuser’s name to a matching system to see if this person has been reported before. The victim has the option to submit information to law enforcement so that a case is opened. The victim would get a notification that the information they submitted has been received.
-
-### Scenario Name: Law Enforcement
-Design Document_ Domestic 2.jpg
-
-In this scenario, the officer receives a notification for a new case via Themis and can review the information before speaking in person with the victim. The officer checks off that he has received the information once he reviews it. After meeting with the victim, the officer fills out the checklist containing details about the situation through Themis (which can be reviewed on a computer, as well) and data is sent to a database.
-
-### Scenario Name: Advocate
-Design Document_ Domestic 3.jpg
-
-In this scenario, the advocate receives a notification of a new case and can review the case details. The advocate communicates with the victim about the situation and later receives a checklist of the victim’s needs, such as help buying food or finding a job. The advocate uses Themis to communicate with other advocacy groups to find resources for the victim. The advocate communicates back with the victim and refers them to the best place for help.
 
 ## Requirements (Design Considerations)
 1. Easy way to communicate
