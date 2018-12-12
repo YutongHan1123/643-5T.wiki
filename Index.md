@@ -1,1 +1,1 @@
-Welcome to my innovation journal
+Welcome to my Designing Innovation journal
