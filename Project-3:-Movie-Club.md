@@ -65,48 +65,54 @@ Jinqi interviewed 2 movie fans, we collected all information we get. Then we con
 * Feel lonely when none of her/his friends in real life like the same movies as her/him;
 * Need great customer service, ex: dealing with requests in no time
 
-# WEEK3
+## Audit of Design Precedents
+1. Online Database of Films
+IMDB and Rotten Tomatoes are online database of information related to films. People could gain information quickly, but they won’t stay at these websites or app quickly, because they just gain info and decide if they want to see the movie.
+2. Readable Article Website
+CINEEMABLEND, Joblo are full of news, article analysis of movie, characters, guess about trailers. However, there’re just 5 people interact with each other under home page article.
+3. Interactive Community
+Douban, Zhihu, Bilibili, Reddit are closed to hot news, new stories discussion communities. Film is too small to attract their users' eyes. But we could learn from them how to hold off-line activity. Bilibili used to hold some very successful off-line activities, like BML in this year, over 10 thousand people participated on the scene and over half a million people participate in online through watching live streaming and send “bullet subtitle”.
+4. Ticket APP
+AMC, Regal and Cinemark are concerned with making a profit off of people who are already meeting, rather than encouraging people with problems interacting to do so.  
+Other than precedents, We want to 
+1. Build a friendly online community with privacy policy;
+2. Encourage users to make friends through sharing movie reviews, discussions and blogs; 
+3. Organize various activities related with movies, attracting users to go outside.
 
+# WEEK3 Stakeholders Personas and Scenarios
+After sharing our ideas with professor Lien, we received some suggestions on revision. She thinks we could do that, but we need to concentrate on the community part, not just the activity part. Because we want to attract people who can't meet friends having the same interest as them. Maybe we wanted to attract too many movie fans. Based on her advice, we did stakeholder mapping, personas, and scenarios. By the way, I drew faster compared with the beginning of the semester.
+## Stakeholder Mapping
+### Abby
+### Ron
+### Dorothy
+## Personas
+### Abby
+### Ron
+### Dorothy
+## Scenarios
+### Abby
+### Ron
+### Dorothy
 
-# WEEK4
-For project 3, we literally redid everything in the design process, so we went through a really rough time at the end of this semester! But we finally make it!
+# WEEK4 User flow, Prototype and First Presentation
+This week we met several times for presentation. We're little afraid of lousy performance. So we observed precedents' app's details to redesign the continued perfection of our app. Jinqi is very tired recently and she spent a lot of time on our project.
+## User Flow
+## Prototype
+## First Presentation
+We gained some valid advice from Lien and classmates. Lien suggested us to delete Ron- a movie fan comes to off-line activity for discounts, which is not our core target audience. By the way, I'm a little hate drawing. Primarily I need to change the purpose and activity from Ron. And classmate suggested us to reduce some functions. The interface is too complex to concentrate on our key functions-community and weekly activity.
 
-Redefine Target Audiences
-First of all, we redefine our target audiences.
+# WEEK5 Final Presentation
+For project 3, we literally redid everything in the design process, so we went through a really rough time at the end of this semester. But we finally make it:)
 
+## Redefine Target Audiences
+We redefine our target audiences-delete people who are care about the price of ticket.
 In the first project, we mainly attracted users by cheap or free tickets. But in fact, the pain point of our key audiences is that it is hard for them to find people who are sharing the interests of the movie in real life.
-
 So our purpose should be building a concrete connection among these people, to help them get together in real life.
-
 With our new purpose, we found three key stakeholders. Thanks to Jinqi who had worked in a big video platform, iQIYI， in China so she, in fact, knew many people who can be our stakeholders!
 
-After finishing Empathy Mapping and Persona which are based on our interviews. We started to think about our new user flow.
-
-Instead of just to get people to come together and play, what we really want to achieve is to facilitate real communication among our users.
-
-So we decide to build an online community first, which is really not an easy task.
-
-So we searched in Chrome and our own brains to find other online communities that already generating certain kinds of culture.
-
-For this kind of Precedents, we chose Zhihu, Douban, Bilibili, and Reddit. They are all relatively mature online communities already, and we learned a lot from them.
-
-Userflow
-
-
-After we finished user flow we started our final prototyping, and then user test. For me, I was still not very familiar with the tools for prototyping apps, so I kept storyboarding in the team.
-
-Storyboards
- 
-
-And finally, the final presentation came, and we got a lot of feedback from the class.
-
-Feedbacks From Class
-How to attract the first 500 users? (maybe visualize the function of "screenshot sharing" could be a way)
-
-Measuring carefully with the genres of movies，the sociality of movies. (why audiences prefer to watch art and romantic movies alone while watching Marve and Star War series with friends and family?)
-
-a Chrismas tree problem: try to narrow down our scope, cut off contents.
-
-We need to spot the wired points of our Interviews.
-
-We can observe the culture set in the online communities that already exist.
+## Feedback
+1. How to attract the first 500 users? (maybe visualize the function of "screenshot sharing" could be a way)
+2. Measuring carefully with the genres of movies，the sociality of movies. (why audiences prefer to watch art and romantic movies alone while watching Marve and Star War series with friends and family?)
+3. A Chrismas tree problem: try to narrow down our scope, cut off contents.
+4. We need to spot the wired points of our Interviews.
+5. We can observe the culture set in the online communities that already exist.
