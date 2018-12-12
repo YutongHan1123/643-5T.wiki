@@ -6,6 +6,7 @@
 
 # WEEK1 Discussion and Ideas
 This week we talked with each other on Wechat, then we found that we need some advice from our professor Lien. Because we are all Chinese, and American movie situation is entirely different of Chinese's. In China, theaters are full of people. You could see China plays the most crucial role of international box office revenue. 
+![](https://github.com/YutongHan1123/643-5T/blob/master/global%20box%20office.png)
 > The international growth was led by China, which rebounded last year after a slowdown in 2016, when the market was hurt by subpar films and governmental scrutiny of [fraudulent box office data](http://www.latimes.com/entertainment/envelope/cotown/la-et-ct-china-film-ip-man-3-fraud-20160318-story.html), among other issues. Revenue in China was up 20% to $7.9 billion, making it the largest market outside the U.S. and Canada.  
 
 
