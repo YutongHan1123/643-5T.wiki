@@ -120,7 +120,7 @@ In the first project, we mainly attracted users by cheap or free tickets. But in
 So our purpose should be building a concrete connection among these people, to help them get together in real life.
 ## Video
 We asked classmate Manouji and my friend Panghu for help. They are very kind! Jinqi cut the video. Unfortunately we had no time to record the voice for video.  
-[Video](https://www.youtube.com/watch?v=CvARCS-djiE&feature=youtu.be)
+[Video](https://youtu.be/PsV9KfO-K2A)
 
 ## Poster
 I sketched the poster and redesign it after getting Jinqi and Yuan's advice.
